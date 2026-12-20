@@ -1,0 +1,18 @@
+{
+    "users": [
+        {
+            "Name": "Ajay",
+            "Age": 17,
+            "standard": "12Th science",
+            "phone": "8390325653",
+            "E-mail": "ajaybind8390@gmail.com"
+        },
+        {
+            "Name": "Laxmi Bind",
+            "Age": 15,
+            "standard": "9TH English medium",
+            "phone": "8390325653",
+            "E-mail": "ajaybind8390@gamil.com"
+        }
+    ]
+}
