@@ -21,6 +21,9 @@ def save_user():
         print("All information are required")
         return
 
+    # If you are a beginner this enough because things below this repuire Intermidiate python skills.
+    # And if you know them you can start reading the code below it.
+
     user = {
         "Name": name,
         "Age": age,
